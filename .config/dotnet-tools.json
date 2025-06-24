@@ -3,28 +3,28 @@
   "isRoot": true,
   "tools": {
     "husky": {
-      "version": "0.6.0",
+      "version": "0.7.2",
       "commands": [
         "husky"
       ],
       "rollForward": false
     },
     "xamlstyler.console": {
-      "version": "3.2404.2",
+      "version": "3.2501.8",
       "commands": [
         "xstyler"
       ],
       "rollForward": false
     },
     "csharpier": {
-      "version": "0.26.7",
+      "version": "1.0.2",
       "commands": [
         "dotnet-csharpier"
       ],
       "rollForward": false
     },
     "refitter": {
-      "version": "1.4.1",
+      "version": "1.6.0",
       "commands": [
         "refitter"
       ],
